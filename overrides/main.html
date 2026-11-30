@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+
+{% block content %}
+  {{ super() }}
+  {% if page.previous_page or page.next_page %}
+    <nav class="archer-pagination" aria-label="翻页导航">
+      {% for target, relation, label, icon in [
+        (page.previous_page, "prev", lang.t("footer.previous"), "arrow-left"),
+        (page.next_page, "next", lang.t("footer.next"), "arrow-right")
+      ] %}
+        {% if target %}
+          <a class="archer-pagination__link archer-pagination__link--{{ relation }}" href="{{ target.url | url }}" rel="{{ relation }}">
+            <span class="archer-pagination__icon md-icon" aria-hidden="true">
+              {% include ".icons/material/" ~ icon ~ ".svg" %}
+            </span>
+            <span>
+              <span class="archer-pagination__direction">{{ label }}</span>
+              {{ target.title | e }}
+            </span>
+          </a>
+        {% endif %}
+      {% endfor %}
+    </nav>
+  {% endif %}
+{% endblock %}

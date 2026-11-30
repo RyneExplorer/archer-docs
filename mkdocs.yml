@@ -1,0 +1,74 @@
+site_name: Archer 用户文档
+site_description: 学习如何登录 Archer、开始会话和使用工作资料。
+repo_name: archersmart/archer-docs
+repo_url: https://github.com/archersmart/archer-docs
+docs_dir: docs
+site_dir: site
+strict: true
+
+theme:
+  name: material
+  custom_dir: overrides
+  language: zh
+  font: false
+  logo: assets/archer-icon.png
+  favicon: assets/archer-icon.png
+  icon:
+    repo: fontawesome/brands/github
+  features:
+    - navigation.tabs
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      toggle:
+        icon: material/brightness-7
+        name: 切换到深色模式
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      toggle:
+        icon: material/brightness-4
+        name: 切换到浅色模式
+
+plugins:
+  - search:
+      lang: zh
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - pymdownx.details
+  - pymdownx.highlight
+  - pymdownx.superfences
+
+extra:
+  generator: false
+
+extra_css:
+  - stylesheets/archer.css
+
+validation:
+  links:
+    anchors: warn
+
+nav:
+  - 用户文档:
+      - 开始使用:
+          - 概览: index.md
+          - 第一次使用 Archer: quickstart.md
+          - 安装和更新桌面版: installation/desktop.md
+          - 登录团队网页版: installation/web.md
+      - 用户指南:
+          - 项目与会话: user-guide/projects-and-sessions.md
+          - 上传附件和查看结果: user-guide/attachments-and-results.md
+          - 选择和配置模型: user-guide/models.md
+          - 接入 OpenAI 兼容模型: integrations/openai-compatible.md
+      - 教程:
+          - 整理交接班记录: tutorials/shift-handover.md
+      - 帮助:
+          - 常见问题: faq.md
+          - 故障排查: troubleshooting.md
+          - 版本说明: release-notes.md
