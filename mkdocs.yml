@@ -65,6 +65,21 @@ nav:
           - 项目与会话: user-guide/projects-and-sessions.md
           - 上传附件和查看结果: user-guide/attachments-and-results.md
           - 选择和配置模型: user-guide/models.md
+          - 数据接入:
+              - 数据库:
+                  - 概览: user-guide/data-sources/index.md
+                  - MySQL: user-guide/data-sources/mysql.md
+                  - PostgreSQL: user-guide/data-sources/postgresql.md
+                  - SQL Server: user-guide/data-sources/sql-server.md
+                  - SQLite: user-guide/data-sources/sqlite.md
+                  - ClickHouse: user-guide/data-sources/clickhouse.md
+                  - MongoDB: user-guide/data-sources/mongodb.md
+                  - Redis: user-guide/data-sources/redis.md
+              - 语义建模:
+                  - 概览: user-guide/semantic-modeling/index.md
+                  - 度量: user-guide/semantic-modeling/measures.md
+                  - 维度: user-guide/semantic-modeling/dimensions.md
+                  - 关系: user-guide/semantic-modeling/relations.md
           - 接入 OpenAI 兼容模型: integrations/openai-compatible.md
       - 教程:
           - 整理交接班记录: tutorials/shift-handover.md
