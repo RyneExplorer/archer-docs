@@ -3,7 +3,10 @@ name = "archer-docs"
 version = "0.1.0"
 description = "Build tooling for the Archer user documentation"
 requires-python = ">=3.11"
-dependencies = ["mkdocs-material==9.7.7"]
+dependencies = [
+    "mkdocs-glightbox==0.5.3",
+    "mkdocs-material==9.7.7",
+]
 
 [tool.uv]
 package = false

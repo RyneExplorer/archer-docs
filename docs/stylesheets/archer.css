@@ -117,7 +117,7 @@
     padding: 0.1rem 0 0.25rem 0.45rem;
   }
 
-  .md-sidebar--primary .md-nav:is([data-md-level="1"], [data-md-level="2"]) > .md-nav__list > .md-nav__item > .md-nav__link {
+  .md-sidebar--primary .md-nav > .md-nav__list > .md-nav__item > .md-nav__link {
     margin-top: 0;
     padding: 0.32rem 0.45rem;
     border-radius: 6px;
@@ -262,4 +262,22 @@
 
 .md-typeset table:not([class]) th {
   background-color: var(--archer-surface);
+}
+
+/* Image lightbox */
+.md-typeset a.glightbox {
+  display: inline-block;
+  line-height: 0;
+  text-decoration: none;
+  cursor: zoom-in;
+}
+
+/* GLightbox styles load after this file, so a higher specificity is required */
+.glightbox-container .goverlay {
+  background-color: rgba(0, 0, 0, 0.9);
+}
+
+.gslide-title {
+  font-size: 0.8rem;
+  text-align: center;
 }
